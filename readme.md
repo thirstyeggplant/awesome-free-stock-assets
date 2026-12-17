@@ -51,6 +51,7 @@
 - [Humaaans](https://www.humaaans.com) - People to assemble from parts.
 - [Open Doodles](https://www.opendoodles.com) - Sketchy illustrations, CC0.
 - [Storyset](https://storyset.com) - Illustrations to recolour and animate; free with credit.
+- [DesignSttock](https://designsttock.com) - Free wallpapers, icons, backgrounds and stock designs, free for commercial use without credit.
 
 ## Icons
 
